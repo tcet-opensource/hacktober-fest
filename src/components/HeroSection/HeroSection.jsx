@@ -14,7 +14,7 @@ function HeroSection() {
   return (
     <div>
       {contentArray.map((item, index) => (
-        <body className="p-6 lg:p-16 overflow-hidden" key={index}>
+        <body className="p-4 sm:p-6 lg:p-16 overflow-hidden" key={index}>
           <img
             src="/HeroSection/Ellipse.svg"
             className="absolute top-0 left-0 z-[-1] h-screen opacity-40"
@@ -25,7 +25,7 @@ function HeroSection() {
               background: "rgba(255, 255, 255, 0.03)",
             }}
           >
-            <div className=" w-full lg:w-1/2 p-5 lg:items-center mx-14 sm:my-12 my-2">
+            <div className="w-full lg:w-1/2 p-3 sm:p-5 lg:items-center mx-0 sm:mx-6 lg:mx-14 sm:my-12 my-2">
               <h1
                 className="text-[#E0E2FF] font-spline text-3xl font-semibold leading-normal mb-2 sm:tracking-wide lg:text-5xl "
                 style={{ lineHeight: "1.3" }}
@@ -40,13 +40,13 @@ function HeroSection() {
               </p>
               <br />
 
-              <div className="flex flex-row gap-3">
+              <div className="flex flex-wrap sm:flex-nowrap flex-row gap-3">
                 <a
   href="https://events.mlh.io/events/10259-hacktoberfest-2023-in-mumbai"
   target="_blank"
   className="z-20"
 >
-  <button className="flex items-center justify-center p-2 button-one rounded-xl button-one bg-[#4C58FE] shadow-lg text-white text-lg font-semibold hover:bg-[#3442D4] transition duration-300 ease-in-out w-36"> 
+  <button className="flex items-center justify-center px-3 py-2 sm:p-2 button-one rounded-xl button-one bg-[#4C58FE] shadow-lg text-white text-base sm:text-lg font-semibold hover:bg-[#3442D4] transition duration-300 ease-in-out w-auto sm:w-36 whitespace-nowrap"> 
     Register Now
   </button>
 </a>
@@ -56,7 +56,7 @@ function HeroSection() {
   target="_blank"
   className="z-20"
 >
-  <button className="flex p-2 justify-center items-center rounded-xl border-2 border-[#3C3E5F] text-white text-lg font-medium hover:opacity-70 transition duration-300 ease-in-out w-36"> 
+  <button className="flex px-3 py-2 sm:p-2 justify-center items-center rounded-xl border-2 border-[#3C3E5F] text-white text-base sm:text-lg font-medium hover:opacity-70 transition duration-300 ease-in-out w-auto sm:w-36 whitespace-nowrap"> 
     About Us
     <img
       src="/HeroSection/chevron-right.svg"
