@@ -25,11 +25,11 @@ function Footer() {
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-2 grid-rows-3 lg:gap-x-40 gap-x-28 text-[#ACB1FF] text-lg font-medium justify-items-start items-center">
+        <div className="grid grid-cols-2 grid-rows-3 lg:gap-x-40 sm:gap-x-28 gap-x-10 text-[#ACB1FF] text-lg font-medium justify-items-start items-center">
           {data.map((item) => {
             return item.linkData1.map((value, i) => (
               <a key={i} href={value.link}>
-                <p>{value.title}</p>
+                <p className="whitespace-nowrap">{value.title}</p>
               </a>
             ));
           })}
@@ -39,7 +39,7 @@ function Footer() {
             return item.addressData.map((item, index) => (
               <div
                 key={index}
-                className="lg:w-[30rem] w-[20rem] flex flex-col gap-2"
+                className="lg:w-[30rem] sm:w-[20rem] w-full flex flex-col gap-2"
               >
                 <p className="text-gray-300 text-2xl">{item.title}</p>
                 <p className="text-gray-400 text-base">{item.address}</p>
